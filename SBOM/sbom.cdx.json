@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/google/googletest"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache-2.0"
+          }
+        }
+      ],
+      "name": "gtest",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "gtest"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.15.2-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "b36921bdd00a457cbc0fea4b1ec2fc6c8dc5e7150708a7764eb985bfee2c1fbe"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "0817a9114afde6e41c7a4033650a802612c5378d09afb675d8b3710aebc89162"
+        }
+      ],
+      "purl": "pkg:rpm/gtest@1.15.2-1",
+      "type": "library",
+      "version": "1.15.2-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "7b42b4d6ed48810c5362c265a17faebe90dc2373c885e5216439d37927f02926"
+        }
+      ],
+      "name": "googletest-1.15.2.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://github.com/google/googletest/releases/download/v1.15.2/googletest-1.15.2.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "googletest-1.15.2.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/google/googletest"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache-2.0"
+          }
+        }
+      ],
+      "name": "gtest",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "gtest"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.15.2-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "b36921bdd00a457cbc0fea4b1ec2fc6c8dc5e7150708a7764eb985bfee2c1fbe"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "0817a9114afde6e41c7a4033650a802612c5378d09afb675d8b3710aebc89162"
+        }
+      ],
+      "purl": "pkg:rpm/gtest@1.15.2-1",
+      "type": "library",
+      "version": "1.15.2-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

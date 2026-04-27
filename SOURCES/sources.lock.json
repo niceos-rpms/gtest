@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "googletest-1.15.2.tar.gz",
+      "gost12": "b8c491c4369532d32a6c5025c8c08d7ba60b06359d13b59520f91214faf031b0",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "googletest-1.15.2.tar.gz",
+      "remote_url": "https://github.com/google/googletest/releases/download/v1.15.2/googletest-1.15.2.tar.gz",
+      "sha256": "7b42b4d6ed48810c5362c265a17faebe90dc2373c885e5216439d37927f02926",
+      "size": 872667,
+      "token": "https://github.com/google/googletest/releases/download/v1.15.2/googletest-1.15.2.tar.gz",
+      "wanted": "googletest-1.15.2.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "gtest",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "1.15.2-1",
+    "name": "gtest",
+    "release": "1",
+    "version": "1.15.2"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "gtest.spec",
+    "gost12": "9c411138e6c5866ebcefcf98794515125ebd697c8c58206a6d26005318e2750f",
+    "preprocessed_sha256": "c04904ad2a7403cffc8bf34f36bf3330819b135a2a15d4aee9259b21923512b4",
+    "sha256": "b36921bdd00a457cbc0fea4b1ec2fc6c8dc5e7150708a7764eb985bfee2c1fbe"
+  }
+}

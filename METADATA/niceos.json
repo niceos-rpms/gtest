@@ -1,0 +1,106 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.55,
+      "cpe": "cpe:2.3:a:google:googletest:*:*:*:*:*:*:*:*",
+      "reason": "github google/googletest"
+    },
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:gtest:gtest:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "cmake",
+      "gcc"
+    ],
+    "Requires": [
+      "gmock = 1.15.2-1",
+      "gtest = 1.15.2-1"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/gtest@1.15.2-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "0817a9114afde6e41c7a4033650a802612c5378d09afb675d8b3710aebc89162",
+  "metadata_format": 2,
+  "package_dir": "gtest",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/gtest.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "googletest-1.15.2.tar.gz",
+        "gost12": "b8c491c4369532d32a6c5025c8c08d7ba60b06359d13b59520f91214faf031b0",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "googletest-1.15.2.tar.gz",
+        "remote_url": "https://github.com/google/googletest/releases/download/v1.15.2/googletest-1.15.2.tar.gz",
+        "sha256": "7b42b4d6ed48810c5362c265a17faebe90dc2373c885e5216439d37927f02926",
+        "size": 872667,
+        "token": "https://github.com/google/googletest/releases/download/v1.15.2/googletest-1.15.2.tar.gz",
+        "wanted": "googletest-1.15.2.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "1.15.2-1",
+    "gost12": "9c411138e6c5866ebcefcf98794515125ebd697c8c58206a6d26005318e2750f",
+    "license": "Apache-2.0",
+    "name_tag": "gtest",
+    "preprocessed_sha256": "c04904ad2a7403cffc8bf34f36bf3330819b135a2a15d4aee9259b21923512b4",
+    "release": "1",
+    "sha256": "b36921bdd00a457cbc0fea4b1ec2fc6c8dc5e7150708a7764eb985bfee2c1fbe",
+    "summary": "GoogleTest C++ unit testing framework",
+    "url": "https://github.com/google/googletest",
+    "version": "1.15.2"
+  },
+  "upstream_hints": {
+    "github": [
+      "google/googletest"
+    ],
+    "gitlab": [],
+    "hosts": [
+      "github.com"
+    ]
+  }
+}
